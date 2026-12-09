@@ -1,208 +1,208 @@
 {
-  "generated_at": "2026-12-08T06:15Z",
+  "generated_at": "2026-12-09T03:55Z",
   "errors": [],
   "zenn": {
     "trending": [
       {
-        "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-        "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-        "likes": 286
-      },
-      {
         "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
         "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-        "likes": 46
+        "likes": 108
       },
       {
-        "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-        "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-        "likes": 37
+        "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+        "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+        "likes": 309
       },
       {
-        "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-        "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-        "likes": 37
+        "title": "AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？",
+        "url": "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+        "likes": 29
       },
       {
         "title": "ハーネスエンジニアリングの定義を知っておこう",
         "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-        "likes": 31
+        "likes": 53
       },
       {
-        "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-        "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-        "likes": 91
+        "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+        "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+        "likes": 54
+      },
+      {
+        "title": "最近の自分の開発スタイルについて",
+        "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+        "likes": 21
+      },
+      {
+        "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+        "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+        "likes": 45
       },
       {
         "title": "僕の考える最強の競馬AI",
         "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-        "likes": 18
+        "likes": 34
       },
       {
         "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
         "url": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
-        "likes": 6
-      },
-      {
-        "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-        "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-        "likes": 21
+        "likes": 16
       },
       {
         "title": "SOC2レポート取得にまつわるあれこれ",
         "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
+        "likes": 18
+      },
+      {
+        "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
+        "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
         "likes": 8
       },
       {
-        "title": "もっと暇になろう。そして実験をしよう。",
-        "url": "https://zenn.dev/gennei/articles/c930a338308701",
-        "likes": 22
+        "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
+        "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
+        "likes": 21
       },
       {
-        "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
-        "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
-        "likes": 20
+        "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+        "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+        "likes": 96
       },
       {
-        "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
-        "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-        "likes": 36
+        "title": "TLA+とTLC入門：順番によって起きるバグを形式検証で発見する",
+        "url": "https://zenn.dev/polysoft/articles/613da360ca673c",
+        "likes": 4
       },
       {
-        "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
-        "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
-        "likes": 36
-      },
-      {
-        "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
-        "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-        "likes": 25
+        "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
+        "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
+        "likes": 10
       }
     ],
     "topics": {
       "ai": [
         {
-          "title": "Claude Code / Cursor で DeepSeek を使うと「reasoning_content」400 エラーが無限ループする",
-          "url": "https://zenn.dev/qianyuan/articles/aae3e81a127515",
+          "title": "ビジネスロジック脆弱性: 一度きりのクーポンが二度通った話",
+          "url": "https://zenn.dev/hackbox_ai/articles/c699eeba226284",
           "likes": 0
         },
         {
-          "title": "Mac の空き容量不足を「測ってから安全に空ける」Claude Code スキル mac-disk-cleanup",
-          "url": "https://zenn.dev/ar1/articles/mac-disk-cleanup-skill",
+          "title": "家庭の衝突を、仕組みで減らせるか ― 離婚後も同居する我が家の「家庭運用」試行記",
+          "url": "https://zenn.dev/u2tko/articles/family-operations-04",
           "likes": 0
         },
         {
-          "title": "Astro・Next.js・Cloudflare Workersで動的llms.txtと.md配信を本番導入する設計パターン",
-          "url": "https://zenn.dev/taiga_corp/articles/992bcde8b415c0",
-          "likes": 0
-        },
-        {
-          "title": "AIアシュアランスを実装する――責任経路OS（RPOS）で責任を運用する",
-          "url": "https://zenn.dev/dantarg/articles/ai-assurance-05-runtime-oss",
-          "likes": 0
-        },
-        {
-          "title": "LangGraph のエージェント、動いたあとに困る 3 つのこと",
-          "url": "https://zenn.dev/aishift/articles/fd2e4123160606",
+          "title": "HappyWan（通称Wan 4.0）API実装ガイド：ゲートウェイ仕様・Idempotency・10本制作コスト試算＆ホストMCP連携",
+          "url": "https://zenn.dev/beatapi/articles/c10491cfdf57f0",
           "likes": 1
         },
         {
-          "title": "Software Factoryの操作をゲームパッドにしてみたけど割とUXいい感じ",
-          "url": "https://zenn.dev/sodeyama/articles/tech-gamepad-software-factory",
+          "title": "SnowflakeのUsage History、いつの間にこんなに増えた？ AI利用料の管理を考えてみる",
+          "url": "https://zenn.dev/nttdata_tech/articles/4703c286d98ee1",
           "likes": 0
         },
         {
-          "title": "a11y-trace-mcp：アクセシビリティの問題と、その原因となるファイルを見つける",
-          "url": "https://zenn.dev/thiyagu/articles/80d6723a55ee82",
-          "likes": 1
+          "title": "Claude Code・CursorのAIっぽい文章・紫グラデUIをSKILL.mdで自動抑止する方法",
+          "url": "https://zenn.dev/bohua/articles/4af1c5a3b9e6ef",
+          "likes": 0
         },
         {
-          "title": "Claude Code・Cursor向け翻訳MCPサーバー比較：文字列MCPとファイル丸ごと翻訳の使い分け",
-          "url": "https://zenn.dev/equalang/articles/f86d85bf07b5cd",
+          "title": "【個人開発】AIに全任せでも質の高いアプリを作りたい",
+          "url": "https://zenn.dev/levtech/articles/96ac38c502fd16",
+          "likes": 0
+        },
+        {
+          "title": "X（旧Twitter）の投稿を、動画の画面の文字・画像の文字まで読んで調査メモにする（Python）",
+          "url": "https://zenn.dev/linkdigest/articles/a38c4a88850c01",
+          "likes": 0
+        },
+        {
+          "title": "MaestroとadbでAIエージェントに計測イベントを確認してもらう",
+          "url": "https://zenn.dev/flierinc/articles/deeffc6ed5a1d9",
           "likes": 1
         }
       ],
       "typescript": [
         {
-          "title": "生徒の実名をサーバーに1文字も送らない設計（Zero-PII）＋Web Workerで個別指導塾のコマ割りを解く個人開発の設計メモ",
-          "url": "https://zenn.dev/taka_dev_works/articles/59236ad8be8856",
+          "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+          "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+          "likes": 4
+        },
+        {
+          "title": "Next.js 15 + node:sqlite + Cloud Run + Web Pushで箱庭SNSを個人規模原価で構築した設計",
+          "url": "https://zenn.dev/miyawakidai/articles/b32b8f922a2c0b",
           "likes": 1
         },
         {
-          "title": "Google Custom Search API 終了前の移行メモ：SerpBase に TypeScript で切り替えた話",
-          "url": "https://zenn.dev/336/articles/b65a12d5d7d0d9",
+          "title": "OPFS + Web Streams で、ブラウザから TAR.GZ を作成・展開する",
+          "url": "https://zenn.dev/juners/articles/ddb51ad699ae54",
           "likes": 1
         },
         {
-          "title": "フォルダ名に「#」を入れたら、Node.jsが設定ファイルを見つけられなくなった",
-          "url": "https://zenn.dev/yusuke_shiki/articles/node-esm-config-path-hash",
+          "title": "【個人開発SaaS】「チーム一括設定」と「個人設定優先」をどう両立する？NULL を活かした3値論理による通知デフォルト設計",
+          "url": "https://zenn.dev/taski_app/articles/18-team-default-and-user-override-design",
           "likes": 1
         },
         {
-          "title": "\"iOS Safariのモーション許可は「タップ直後・awaitより前」に呼ぶ——8th Wallに英語の許可画面を出させない方法\"",
-          "url": "https://zenn.dev/szkkzm/articles/1cc79e4257466e",
+          "title": "ブラウザ上で漫画の文字を消す：インペインティングモデルを使わずにどこまで行けたか（実測と失敗記録）",
+          "url": "https://zenn.dev/rubysoluto/articles/f73b9252e85c8e",
           "likes": 1
         },
         {
-          "title": "「型安全」だとしても、ドメインルールが守れているとは限らない - DDD奮闘日記③",
-          "url": "https://zenn.dev/appleworld/articles/fddd-domain-typesafe",
-          "likes": 2
-        },
-        {
-          "title": "AIに議事録からタスクを登録させたら、やらなくていい仕事まで入ってきた",
-          "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-01-task-extraction",
-          "likes": 2
-        },
-        {
-          "title": "Claude と一緒に学びながらゼロから作る TypeScript 製 Transformer",
-          "url": "https://zenn.dev/mediba/articles/f9fff4dc052717",
+          "title": "ゲームのコードに手を入れずにブラウザゲームを11言語に翻訳した（MutationObserver）",
+          "url": "https://zenn.dev/zoomygames/articles/4e3e86869cabd1",
           "likes": 1
         },
         {
-          "title": "Three.js × VRoid × Web Audioで「スマホブラウザ60fpsの3Dタイツ伝線物理」を実装した技術メモ",
-          "url": "https://zenn.dev/31d1as51/articles/9c96709f255f13",
+          "title": "Vite + React × Amplify Gen2 のフロントエンド設計 ― 楽観的UIとVitestテスト",
+          "url": "https://zenn.dev/atsupi/articles/c71cebd28788e2",
+          "likes": 1
+        },
+        {
+          "title": "友達と忘年会用のビンゴアプリを作った話",
+          "url": "https://zenn.dev/schwarzwald/articles/c236984598cb05",
           "likes": 1
         }
       ],
       "security": [
         {
-          "title": "生徒の実名をサーバーに1文字も送らない設計（Zero-PII）＋Web Workerで個別指導塾のコマ割りを解く個人開発の設計メモ",
-          "url": "https://zenn.dev/taka_dev_works/articles/59236ad8be8856",
+          "title": "ビジネスロジック脆弱性: 一度きりのクーポンが二度通った話",
+          "url": "https://zenn.dev/hackbox_ai/articles/c699eeba226284",
+          "likes": 0
+        },
+        {
+          "title": "EC-CUBE Stripe 支付插件(< 1.1.2)未认证 Stored XSS 导致管理员权限接管(CVE Not Assigned)",
+          "url": "https://zenn.dev/cyberheatradar/articles/aaac924050052a",
+          "likes": 0
+        },
+        {
+          "title": "LINE Webhook の署名検証でハマった3点 — 生ボディ・定数時間比較・waitUntil",
+          "url": "https://zenn.dev/huab/articles/31ea3f74859c63",
           "likes": 1
         },
         {
-          "title": "MCP Proxyの活用と注意点について",
-          "url": "https://zenn.dev/cybercommand/articles/71228460db3066",
+          "title": "SafeLine WAFでたどるアカウントのっとり：ログインとセッションをまたぐしらべかた",
+          "url": "https://zenn.dev/aoi_sato8734/articles/safeline-account-takeover-investi-20261209-692507d",
           "likes": 1
         },
         {
-          "title": "今週の用語集（2026/11/30-2026/12/06）",
-          "url": "https://zenn.dev/kanbeworks/articles/b613d207cdbad2",
+          "title": "俺の正直度は90%だ",
+          "url": "https://zenn.dev/s_karuta/articles/bc0d7c119c1330",
           "likes": 1
         },
         {
-          "title": "claude -p は未信頼フォルダの hooks・env・.mcp.json を動かすか: 止め方ごとに止まるものを実測（2.1.326）",
-          "url": "https://zenn.dev/yorusuzu/articles/claude-code-p-untrusted-folder-hooks-mcp",
-          "likes": 2
-        },
-        {
-          "title": "RAGの裏側が狙われる？OWASP LLM08 Vector and Embedding Weaknessesを初心者向けに解説",
-          "url": "https://zenn.dev/mapellion/articles/owasp-llm08-vector-embedding-weaknesses",
+          "title": "日本主要サイト91社をパッシブ実測した結果と、既存サイトを壊さず平均+25点上げるOSS「jpshield」",
+          "url": "https://zenn.dev/yune_jp/articles/jpshield-japan-top100-passive-audit-2026",
           "likes": 1
         },
         {
-          "title": "【Perplexity】AIによる攻撃を、華麗に打ち返すために",
-          "url": "https://zenn.dev/knowledgesense/articles/4c95ae7e8bed08",
-          "likes": 4
+          "title": "PythonとNext.jsで同じことが起きる前に",
+          "url": "https://zenn.dev/ryuji_kokawa/articles/168dc02fff474b",
+          "likes": 1
         },
         {
-          "title": "Mythos 5.2 が使えるようになったので、Opus 5.5 とコードから脆弱性を見つける精度を比べてみた",
-          "url": "https://zenn.dev/terass_dev/articles/12e9bdb2a99f13",
-          "likes": 4
-        },
-        {
-          "title": "Internet Observation Report --- 2026年11月",
-          "url": "https://zenn.dev/t4n4bot4/articles/internet-observation-report-2026-11",
+          "title": "Windows Server 2016のサポートが2027年1月で終了 ― 中小企業のサーバーを「延長・更新・クラウド・廃止」のどれにするか",
+          "url": "https://zenn.dev/silverflamellc/articles/b4cf372938dc07",
           "likes": 1
         }
       ]
@@ -210,202 +210,202 @@
   },
   "hackernews": [
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "points": 835,
-      "comments": 90
+      "title": "Nano Banana 3",
+      "url": "https://news.ycombinator.com/item?id=50810966",
+      "points": 901,
+      "comments": 453
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://news.ycombinator.com/item?id=50793983",
-      "points": 543,
-      "comments": 147
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://news.ycombinator.com/item?id=50807594",
+      "points": 763,
+      "comments": 330
     },
     {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://news.ycombinator.com/item?id=50793627",
-      "points": 532,
-      "comments": 175
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://news.ycombinator.com/item?id=50809071",
+      "points": 723,
+      "comments": 505
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://news.ycombinator.com/item?id=50800677",
-      "points": 524,
-      "comments": 120
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "points": 705,
+      "comments": 389
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "points": 523,
-      "comments": 466
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://news.ycombinator.com/item?id=50810882",
+      "points": 697,
+      "comments": 286
     },
     {
-      "title": "They are vibecoding in the field",
-      "url": "https://news.ycombinator.com/item?id=50797510",
-      "points": 507,
-      "comments": 284
+      "title": "State of AI, 2026",
+      "url": "https://news.ycombinator.com/item?id=50810899",
+      "points": 352,
+      "comments": 124
     },
     {
-      "title": "Tesla and SpaceX end talks over merger",
-      "url": "https://news.ycombinator.com/item?id=50794287",
-      "points": 338,
-      "comments": 556
-    },
-    {
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "url": "https://news.ycombinator.com/item?id=50797321",
-      "points": 335,
-      "comments": 195
-    },
-    {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://news.ycombinator.com/item?id=50799662",
+      "title": "Vega",
+      "url": "https://news.ycombinator.com/item?id=50813095",
       "points": 321,
-      "comments": 100
+      "comments": 82
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "points": 273,
-      "comments": 249
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://news.ycombinator.com/item?id=50814491",
+      "points": 306,
+      "comments": 202
     },
     {
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "url": "https://news.ycombinator.com/item?id=50799160",
-      "points": 259,
-      "comments": 61
+      "title": "Local LLM development is here?",
+      "url": "https://news.ycombinator.com/item?id=50806994",
+      "points": 276,
+      "comments": 292
     },
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://news.ycombinator.com/item?id=50800830",
-      "points": 223,
-      "comments": 62
+      "title": "Frank Miller has died",
+      "url": "https://news.ycombinator.com/item?id=50811152",
+      "points": 272,
+      "comments": 119
     },
     {
-      "title": "GitHub needs collective moderation primitives",
-      "url": "https://news.ycombinator.com/item?id=50797440",
-      "points": 198,
-      "comments": 107
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://news.ycombinator.com/item?id=50813672",
+      "points": 250,
+      "comments": 89
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://news.ycombinator.com/item?id=50803268",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://news.ycombinator.com/item?id=50810573",
+      "points": 220,
+      "comments": 83
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://news.ycombinator.com/item?id=50811663",
       "points": 170,
-      "comments": 86
+      "comments": 105
     },
     {
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://news.ycombinator.com/item?id=50779738",
-      "points": 127,
-      "comments": 56
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://news.ycombinator.com/item?id=50816784",
+      "points": 166,
+      "comments": 85
     },
     {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://news.ycombinator.com/item?id=50803168",
-      "points": 118,
-      "comments": 11
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://news.ycombinator.com/item?id=50807506",
+      "points": 164,
+      "comments": 29
     },
     {
-      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
-      "url": "https://news.ycombinator.com/item?id=50762214",
-      "points": 79,
-      "comments": 25
+      "title": "The War Thunder Forum Closure",
+      "url": "https://news.ycombinator.com/item?id=50800730",
+      "points": 140,
+      "comments": 239
     },
     {
-      "title": "Beyond the Theorem Economy",
-      "url": "https://news.ycombinator.com/item?id=50802424",
-      "points": 79,
-      "comments": 21
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://news.ycombinator.com/item?id=50810109",
+      "points": 132,
+      "comments": 108
     },
     {
-      "title": "First footage of an anglerfish sucking prey into its toothed maw",
-      "url": "https://news.ycombinator.com/item?id=50780079",
-      "points": 76,
-      "comments": 17
+      "title": "The New Autodidacts",
+      "url": "https://news.ycombinator.com/item?id=50804628",
+      "points": 132,
+      "comments": 59
     },
     {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://news.ycombinator.com/item?id=50803387",
-      "points": 70,
-      "comments": 9
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://news.ycombinator.com/item?id=50811208",
+      "points": 131,
+      "comments": 81
+    },
+    {
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "url": "https://news.ycombinator.com/item?id=50745221",
+      "points": 117,
+      "comments": 20
     }
   ],
   "hatena": {
     "it": [
       {
-        "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
-        "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
-        "bookmarks": 257
+        "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
+        "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+        "bookmarks": 281
       },
       {
-        "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
-        "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
-        "bookmarks": 63
+        "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+        "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+        "bookmarks": 259
       },
       {
-        "title": "ABC予想もAIで証明か　リーマン予想を解いた米数学者がXに投稿：朝日新聞",
-        "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
-        "bookmarks": 37
+        "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
+        "url": "https://eng-blog.iij.ad.jp/archives/38324",
+        "bookmarks": 74
       },
       {
-        "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
-        "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
-        "bookmarks": 170
+        "title": "いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリティ系全停止、ブート順変更など、想像をはるかに超える状態で返ってきた",
+        "url": "https://togetter.com/li/2780511",
+        "bookmarks": 57
       },
       {
-        "title": "【PHP】PEAR/PECL終了のお知らせ - Qiita",
-        "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
-        "bookmarks": 50
+        "title": "AI 駆動開発における継続的品質保証と QA 民主化 - Qiita",
+        "url": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+        "bookmarks": 71
       },
       {
-        "title": "GoogleとMozillaが楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針を表明",
-        "url": "https://gigazine.net/news/20261207-google-mozilla-p-256/",
-        "bookmarks": 91
+        "title": "Anthropic、「Claude」での暗号解読を禁止",
+        "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+        "bookmarks": 66
       },
       {
-        "title": "確認の電話のかけ直しを、Amazon Connect と Lex のボイスボットに任せるまで - Speee DEVELOPER BLOG",
-        "url": "https://tech.speee.jp/entry/follow-up-calls-voicebot",
-        "bookmarks": 41
-      },
-      {
-        "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-        "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-        "bookmarks": 60
-      },
-      {
-        "title": "JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか - NTT docomo Business Engineers' Blog",
-        "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
-        "bookmarks": 45
-      },
-      {
-        "title": "「AIの成果物に責任を持つ」。それって具体的に何をすること？ - MonotaRO Tech Blog",
-        "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
-        "bookmarks": 18
-      },
-      {
-        "title": "攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻殻機動隊すぎ」「第三次世界大戦、提供はAWS」→攻撃側のポート開けっ放しで全部バレる",
-        "url": "https://posfie.com/@nirvana_oppai/p/3Ol2hHw",
-        "bookmarks": 112
-      },
-      {
-        "title": "ITエンジニアのためのライフスタイルメディア KIKKAKE ITREND",
-        "url": "https://itrend.kikkakeagent.co.jp/articles/231",
-        "bookmarks": 34
-      },
-      {
-        "title": "エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ　アクセス制御に不備　約3年半にわたり",
-        "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
-        "bookmarks": 30
-      },
-      {
-        "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261208de88069",
+        "title": "モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+        "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
         "bookmarks": 51
       },
       {
-        "title": "全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2162740.html",
-        "bookmarks": 15
+        "title": "小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作",
+        "url": "https://gigazine.net/news/20261209-neo-author/",
+        "bookmarks": 66
+      },
+      {
+        "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
+        "url": "https://levtech.jp/media/detail_980/",
+        "bookmarks": 22
+      },
+      {
+        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+        "bookmarks": 38
+      },
+      {
+        "title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた - piyolog",
+        "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+        "bookmarks": 35
+      },
+      {
+        "title": "Unhobbling agent harnesses / claude.dev Blog",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "bookmarks": 70
+      },
+      {
+        "title": "ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」",
+        "url": "https://gigazine.net/news/20261208-materia-ui/",
+        "bookmarks": 35
+      },
+      {
+        "title": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG",
+        "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+        "bookmarks": 21
+      },
+      {
+        "title": "価格.com - 東プレ、「ATOK」の45周年を記念した左右分割式キーボード「REALFORCE RS1 ATOK45th Limited」",
+        "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0150/id=160875/",
+        "bookmarks": 28
       }
     ]
   }
